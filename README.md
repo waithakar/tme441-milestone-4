@@ -126,7 +126,7 @@ $$
 y_c=Z\frac{156-u}{314.2},\quad x_c=Z+11.5
 $$
 
-The estimated range is $r=\sqrt{x_c^2+y_c^2}$ and bearing is $\beta=\operatorname{atan2}(y_c,x_c)$. The cube center is estimated using the robot pose, the measured bearing, and a 3.75 cm offset from the visible face. Tags outside the field (with a 3 cm tolerance) and IDs already processed are rejected.
+The estimated range is $r=\sqrt{x_c^2+y_c^2}$ and bearing is $\beta=\mathrm{atan2}(y_c,x_c)$. The cube center is estimated using the robot pose, the measured bearing, and a 3.75 cm offset from the visible face. Tags outside the field (with a 3 cm tolerance) and IDs already processed are rejected.
 
 The apparent aspect ratio of the tag also provides an estimate of horizontal face rotation:
 
