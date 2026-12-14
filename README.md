@@ -53,9 +53,8 @@ mechanism developed during the previous milestones.
 
 | Front view | Side view | Top view |
 | :---: | :---: | :---: |
-| <img src="docs/Front%20View.webp" width="230"> | <img src="docs/side%20view.webp" width="230"> | <img src="docs/Top%20View.webp" width="230"> |
+| <img src="docs/Front%20View.jpg" width="230"> | <img src="docs/side%20view.jpg" width="230"> | <img src="docs/Top%20View.jpg" width="230"> |
 | Lifting and gripping mechanism | Robot chassis and forklift assembly | Electronics and sensor layout |
-
 ## Autonomous mission
 
 The `runMission()` function coordinates the entire operation. It checks that the lift has been zeroed, resets the robot pose and tag history, opens the jaws, and raises the carriage out of the sensors' field of view.
@@ -241,7 +240,7 @@ The initial tests exposed problems with abrupt acceleration, missed camera detec
 The following 30-second time-lapse demonstrates the robot's
 operation during development testing on December 10, 2026.
 
-[Watch the Milestone 4 demonstration video](docs/Milestone4_Demo_Clean.mp4)
+[Watch or download the Milestone 4 demonstration video](https://github.com/waithakar/tme441-milestone-4/raw/refs/heads/main/docs/Milestone4_Demo_Clean.mp4)
 
 ## Conclusion and limitations
 
