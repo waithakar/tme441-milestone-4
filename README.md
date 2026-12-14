@@ -45,6 +45,17 @@ Our solution combines the motor control developed in Milestone 1, the camera and
 | SG90 servo and rack-and-pinion mechanism | Controls the gripping jaws and tipping ledges. |
 | HC-05 Bluetooth module (pins 0 and 1) | Wireless serial communication and program upload. |
 
+### Physical robot assembly
+
+The completed robot integrates the differential-drive platform,
+Arduino Mega 2560, HuskyLens camera, and custom forklift
+mechanism developed during the previous milestones.
+
+| Front view | Side view | Top view |
+| :---: | :---: | :---: |
+| <img src="docs/Front%20View.webp" width="230"> | <img src="docs/side%20view.webp" width="230"> | <img src="docs/Top%20View.webp" width="230"> |
+| Lifting and gripping mechanism | Robot chassis and forklift assembly | Electronics and sensor layout |
+
 ## Autonomous mission
 
 The `runMission()` function coordinates the entire operation. It checks that the lift has been zeroed, resets the robot pose and tag history, opens the jaws, and raises the carriage out of the sensors' field of view.
@@ -224,6 +235,13 @@ The team tested the individual subsystems before evaluating the complete mission
 | Dec. 14 | Final mission with two rotated cubes | All mission stages reported successful. |
 
 The initial tests exposed problems with abrupt acceleration, missed camera detections, accumulated navigation error, and inconsistent pickup and tipping. The principal improvements were gradual acceleration, heading correction, continuous camera scanning, resetting the processed-tag list before each mission, and limited retries for failed operations. Some experimental changes on December 10 reduced performance and were reverted before the final run.
+
+## Robot demonstration
+
+The following 30-second time-lapse demonstrates the robot's
+operation during development testing on December 10, 2026.
+
+[Watch the Milestone 4 demonstration video](docs/Milestone4_Demo_Clean.mp4)
 
 ## Conclusion and limitations
 
