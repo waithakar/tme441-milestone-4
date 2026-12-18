@@ -250,4 +250,12 @@ Dead reckoning remains sensitive to wheel slip and accumulated position error. C
 
 ## Credits
 
-Developed by **Nestor Castro, Isaac Waithaka, and Mark Medina (AA Team 2)** for TME 441 Mechatronics, Fall 2026. Starter code provided by Matthew Ford. Technical documentation, figures, and reported test results are based on Isaac Waithaka's team milestone summary dated December 14, 2026.
+Developed by AA Team 2:
+
+- Nestor Castro
+- Isaac Waithaka
+- Mark Medina
+
+TME 441 – Mechatronics | Fall 2026
+
+Starter code provided by Dr. Matthew Ford.
